@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Updating User Repositories with Copier &#8212; epics-containers.github.io 4.2.1.dev183+g739a4269f documentation</title>
+    <title>Updating User Repositories with Copier &#8212; epics-containers.github.io 4.2.1.dev185+g0f2e38f86 documentation</title>
   
   
   
@@ -40,7 +40,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../_static/documentation_options.js?v=3a93dfc3"></script>
+    <script src="../_static/documentation_options.js?v=958c5b29"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -545,7 +545,7 @@ edit, or a merge that applied cleanly in the wrong place) and the template
 stops changing that file, no later update will touch it again.</p>
 <p>So <code class="docutils literal notranslate"><span class="pre">_commit</span></code> in <code class="docutils literal notranslate"><span class="pre">.copier-answers.yml</span></code> can report the latest template version
 while files such as <code class="docutils literal notranslate"><span class="pre">.pre-commit-config.yaml</span></code>, <code class="docutils literal notranslate"><span class="pre">renovate.json</span></code> or
-<code class="docutils literal notranslate"><span class="pre">ci_verify.sh</span></code> still hold an old version. Copier leaves no <code class="docutils literal notranslate"><span class="pre">.rej</span></code> files or
+<code class="docutils literal notranslate"><span class="pre">.services/ci_verify.py</span></code> still hold an old version. Copier leaves no <code class="docutils literal notranslate"><span class="pre">.rej</span></code> files or
 conflict markers to warn you.</p>
 <p>To check whether your repository matches a clean render, re-render it in a
 throwaway clone and look at the result. Run this from the root of your
