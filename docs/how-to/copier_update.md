@@ -79,7 +79,7 @@ stops changing that file, no later update will touch it again.
 
 So `_commit` in `.copier-answers.yml` can report the latest template version
 while files such as `.pre-commit-config.yaml`, `renovate.json` or
-`ci_verify.sh` still hold an old version. Copier leaves no `.rej` files or
+`.services/ci_verify.py` still hold an old version. Copier leaves no `.rej` files or
 conflict markers to warn you.
 
 To check whether your repository matches a clean render, re-render it in a
